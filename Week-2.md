@@ -1,0 +1,3 @@
+### Lab 2.1: Getting Started with Amazon EC2
+* Deliverable-1: Submit Screenshot that shows your instance running in EC2 Console
+in this first deliverable you would create a new instance with a key key you have created previously with the security group that I had created previously. The Key name that I had created was ZhangAWS1 and a Security Group name Zhang_SG_USEAST1. From there you are still having the instance type the same as the previous instance that I created which was t2.micro. For security group names to change the security group make sure had gone to actions in top right taskbar in the dropdown of actions go to security then change security groups which in the search bar you can add the security group. Removing the default security group.
